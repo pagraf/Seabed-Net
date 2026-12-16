@@ -20,12 +20,12 @@ COMMERCIAL APPLICATIONS AND LICENSING
 
 The public licence does not grant permission for commercial use. Commercial
 licensing enquiries, professional integration and operational deployment are
-coordinated through 3DeepVision P.C.:
+coordinated by Panagiotis Agrafiotis:
 
-Website: https://3deepvision.eu/
+email: agrafiotis.panagiotis@gmail.com
 
 Commercial use requires a separate written agreement with the applicable
-rights holder(s). 3DeepVision acts as the commercial contact; this notice does
+rights holder(s). Panagiotis Agrafiotis acts as the commercial contact; this notice does
 not transfer copyright or imply rights beyond those held or authorised by the
 relevant rights holder(s).
 
