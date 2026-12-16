@@ -10,9 +10,9 @@ This repository provides the research implementation accompanying the article:
 
 **Non-commercial research use.** The original research implementation is publicly available under the repository's [CC BY-NC-SA 4.0 licence](LICENSE.txt), subject to the terms and any third-party notices. Use, modification and redistribution permitted under that licence require appropriate attribution and compliance with its NonCommercial and ShareAlike conditions. The associated publication should be cited when using Seabed-Net in scientific work.
 
-**Commercial licensing and implementation.** Commercial uses are not authorised by the public NonCommercial licence and require a separate written agreement with the applicable rights holder(s). For enquiries about commercial licensing, professional integration or operational deployment, contact **[3DeepVision P.C.](https://3deepvision.eu/)**. This contact designation does not change the original copyright ownership or scientific attribution.
+**Commercial licensing and implementation.** Commercial uses are not authorised by the public NonCommercial licence and require a separate written agreement with the applicable rights holder(s). For enquiries about commercial licensing, professional integration or operational deployment, contact Dr. Panagiotis Agrafiotis. This contact designation does not change the original copyright ownership or scientific attribution.
 
-**Research provenance.** Seabed-Net was developed in the context of the EU-funded MagicBathy research project, with work carried out at the Remote Sensing Image Analysis group of Technische Universität Berlin. 3DeepVision is the commercial contact for implementation enquiries; the research and publication remain attributed to their original authors and institutions.
+**Research provenance.** Seabed-Net was developed in the context of the EU-funded MagicBathy research project, with work carried out at the Remote Sensing Image Analysis group of Technische Universität Berlin. Panagiotis Agrafiotis is the commercial contact for implementation enquiries; the research and publication remain attributed to their original authors and institutions.
 
 **External assets.** Externally hosted pretrained models, third-party dependencies and the MagicBathyNet dataset may have additional or distinct terms. Review the notices applicable to each asset. Use of outputs for hydrographic, navigational or other safety-critical purposes requires independent validation; the research results do not constitute hydrographic certification.
 
@@ -125,7 +125,7 @@ For further evaluation details and accuracy metrics, read the [research paper](h
 
 **Scientific enquiries, reproducibility and research feedback:** pagraf@central.ntua.gr
 
-**Commercial licensing, implementation and operational deployment enquiries:** [3DeepVision P.C.](https://3deepvision.eu/)
+**Commercial licensing, implementation and operational deployment enquiries:** Panagiotis Agrafiotis (pagraf@central.ntua.gr)
 
 The scientific attribution of Seabed-Net remains with the paper's authors. The commercial contact above does not imply a transfer of copyright.
 
